@@ -23,3 +23,6 @@ reports/incoming/
 !reports/drift-summary.json
 !reports/final-evaluation.json
 
+
+.vercel
+.env*
