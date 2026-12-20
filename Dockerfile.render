@@ -1,0 +1,15 @@
+FROM python:3.14.2-slim
+
+WORKDIR /app
+ENV PYTHONPATH=/app/src
+ENV FRAUD_MODEL_DIR=/app/model
+ENV PYTHONUNBUFFERED=1
+
+RUN apt-get update && apt-get install -y --no-install-recommends libgomp1 && rm -rf /var/lib/apt/lists/*
+COPY requirements-serving.txt .
+RUN python -m pip install --no-cache-dir -r requirements-serving.txt
+COPY src/ ./src/
+COPY deploy/model/ ./model/
+
+EXPOSE 8000
+CMD ["sh", "-c", "python -m uvicorn fraud_detection.api:app --host 0.0.0.0 --port ${PORT:-8000}"]

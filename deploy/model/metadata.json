@@ -1,0 +1,50 @@
+{
+  "model_name": "fraud-triage",
+  "model_version": "2",
+  "source_run_id": "aa9749f75ed647b3ad78fa0277a48b97",
+  "config_name": "xgb_d7_unweighted",
+  "threshold": 0.007232561707496643,
+  "feature_columns": [
+    "Time",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V15",
+    "V16",
+    "V17",
+    "V18",
+    "V19",
+    "V20",
+    "V21",
+    "V22",
+    "V23",
+    "V24",
+    "V25",
+    "V26",
+    "V27",
+    "V28",
+    "Amount"
+  ],
+  "files_sha256": {
+    "preprocessing.joblib": "5bd21aa7a254ff3161928b16700bc0b57328ed5236bafc766c9a9f9e8ed08088",
+    "model.ubj": "ec4d8d7867574045bfac6b3d047edf38c75a0860916367e80ac73eac76c959e9"
+  },
+  "package_versions": {
+    "numpy": "2.4.4",
+    "pandas": "3.0.2",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.6.0",
+    "xgboost": "3.4.1"
+  }
+}

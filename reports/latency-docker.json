@@ -1,0 +1,19 @@
+{
+  "label": "docker",
+  "url": "http://127.0.0.1:8000",
+  "requests": 200,
+  "warmup": 20,
+  "concurrency": 1,
+  "payload": "Synthetic Time, Amount and 28 PCA feature values",
+  "measurement": "HTTP round trip including JSON encoding and response decoding",
+  "host_os": "Windows-11-10.0.26300-SP0",
+  "host_cpu": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+  "host_logical_cpus": 12,
+  "python": "3.14.2",
+  "latency_ms": {
+    "mean": 18.161,
+    "p50": 14.595,
+    "p95": 36.147,
+    "p99": 41.911
+  }
+}

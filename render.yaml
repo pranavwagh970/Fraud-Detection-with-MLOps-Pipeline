@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: fraud-triage-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile.render
+    dockerContext: .
+    healthCheckPath: /health

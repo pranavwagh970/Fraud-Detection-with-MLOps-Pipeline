@@ -1,0 +1,12 @@
+FROM node:24-alpine
+
+WORKDIR /app
+COPY package.json package-lock.json ./
+RUN npm ci
+COPY vite.config.js ./
+COPY frontend/ ./frontend/
+COPY reports/final-evaluation.json reports/drift-summary.json reports/latency-docker.json ./reports/
+RUN npm run build
+
+EXPOSE 4173
+CMD ["./node_modules/.bin/vite", "preview", "--host", "0.0.0.0", "--port", "4173"]

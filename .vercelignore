@@ -1,0 +1,10 @@
+.venv/
+data/
+deploy/
+src/
+scripts/
+tests/
+mlruns/
+mlartifacts/
+mlflow.db*
+artifacts/
