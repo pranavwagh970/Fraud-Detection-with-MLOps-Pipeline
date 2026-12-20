@@ -181,6 +181,8 @@ The sections above record the measured results and the local reproduction comman
 
 The responsive dashboard presents the saved holdout results, validation trade-offs, local latency measurements, drift reports and pipeline milestones. Its live scoring form sends synthetic transactions to the FastAPI model. The dashboard labels historical measurements and demonstration batches explicitly.
 
+The hosted demo is at [Triage Studio](https://triage-studio.vercel.app). The [Render API health endpoint](https://fraud-triage-api.onrender.com/health) reports the deployed model version. Verify the hosted connection with `node scripts/check_deployment.mjs`.
+
 For local development, start the API with the exported model and then run the frontend.
 
 ```powershell
